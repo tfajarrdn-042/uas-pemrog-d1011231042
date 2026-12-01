@@ -31,9 +31,9 @@ NIM D1011231042 menghasilkan:
 - Spasi s = 93 cm
 
 ## Catatan perhitungan
-Rumus Converse–Labarre dan pembatasan kapasitas kelompok mengikuti arahan kasus B2. Untuk membuat estimasi yang bisa dijalankan dari kolom data CSV yang tersedia, program memakai pendekatan sederhana: Qp dari qt di ujung tiang, Qs dari alpha_s x qc rata-rata x luas selimut interval, cu = qc rata-rata/Nk, dan kapasitas blok dari geser sisi serta tahanan ujung blok.
+Rumus Converse–Labarre dan pembatasan kapasitas kelompok mengikuti arahan kasus B2. Untuk membuat estimasi yang bisa dijalankan dari kolom data CSV yang dilampirkan, program memakai pendekatan sederhana: Qp dari qt di ujung tiang, Qs dari alpha_s x qc rata-rata x luas selimut interval, cu = qc rata-rata/Nk, dan kapasitas blok dari geser sisi serta tahanan ujung blok.
 
-Nilai `ALPHA_S = 0.01`, `NK = 15`, `NC = 9`, dan faktor izin 3 adalah asumsi pendekatan yang ditulis terbuka di kode, bukan nilai yang dinyatakan langsung pada file soal. Periksa kembali asumsi dan metode yang diminta dosen sebelum menjadikan hasil sebagai desain lapangan. Hasil ini merupakan latihan pemrograman, bukan rekomendasi konstruksi.
+Nilai `ALPHA_S = 0.01`, `NK = 15`, `NC = 9`, dan faktor izin 3 adalah asumsi pendekatan yang ditulis terbuka di kode, bukan nilai yang dinyatakan langsung pada file soal. nb. asumsi karena tidak ada dicantumkan di soal buat kasus B2
 
 ## File hasil
 Setelah program dijalankan, hasilnya muncul di folder `output/`:
